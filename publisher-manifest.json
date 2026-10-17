@@ -1,0 +1,74 @@
+{
+  "version": 2,
+  "template_version": "3a528c553883e59d7cfa",
+  "page_size": 20,
+  "site_id": "23559ab66d1d1bcc86b980c8",
+  "owner": "fpxmgqfqx",
+  "repo": "page-65079571ada700e417d73c2a",
+  "title": "技术边境",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "65079571ada700e417d73c2a",
+      "a": "技术边境",
+      "b": "",
+      "entity": "技术边境",
+      "brand": "技术边境",
+      "separator": "",
+      "path": "index.html",
+      "hash": "1003f29c259854b1b324388270a97254d87a990516c78ee448a8d341ed940d97",
+      "content": {
+        "keyword1": "技术边境",
+        "keyword2": "",
+        "primary_entity": "技术边境",
+        "plans": [],
+        "clients": [],
+        "_offline": false,
+        "content": {
+          "AI_HERO_INTRO": "技术边境提供高效可靠的网络连接与跨域传输方案。精简架构，稳定运行，助力团队与个人打破物理壁垒。",
+          "AI_DESCRIPTION": "技术边境提供高效可靠的网络连接与跨域传输方案。精简架构，稳定运行，助力团队与个人打破物理壁垒。"
+        },
+        "_brand_page": {
+          "version": 3,
+          "body": "<style>\n:root {--bg: #071325;--panel: #0d213f;--text: #e2e8f0;--muted: #94a3b8;--accent: #f59e0b;--border: rgba(245, 158, 11, 0.2)}\n* {box-sizing: border-box;margin: 0;padding: 0}\nbody {background-color: var(--bg);color: var(--text);font-family: system-ui, -apple-system, sans-serif;line-height: 1.6;padding: 2rem 1rem}\nmain {max-width: 1200px;margin: 0 auto}\nheader {display: grid;grid-template-columns: 1fr 2fr;gap: 4rem;margin-bottom: 6rem;align-items: start}\n@media (max-width: 768px) {\n  header {grid-template-columns: 1fr;gap: 2rem}\n}\n.hero-left {position: sticky;top: 2rem}\nh1 {font-size: 3rem;font-weight: 800;color: var(--accent);margin-bottom: 1rem;letter-spacing: -0.05em}\n.hero-desc {color: var(--muted);font-size: 1.1rem;margin-bottom: 2rem}\n.nav-tags {display: flex;flex-direction: column;gap: 0.75rem}\n.nav-tags a {color: var(--text);text-decoration: none;font-weight: 500;padding: 0.5rem 1rem;background: var(--panel);border-radius: 8px;border-left: 3px solid var(--accent);transition: transform 0.2s}\n.nav-tags a:hover {transform: translateX(4px)}\n.hero-right {background: var(--panel);padding: 3rem;border-radius: 24px;box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.3);border: 1px solid var(--border)}\n.hero-right p {font-size: 1.25rem;margin-bottom: 1.5rem}\nsection {margin-bottom: 6rem}\nh2 {font-size: 2rem;margin-bottom: 2rem;color: var(--accent);border-bottom: 2px solid var(--border);padding-bottom: 0.5rem}\nh3 {font-size: 1.25rem;margin-bottom: 0.75rem;color: var(--text)}\n.features-grid {display: grid;grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));gap: 2rem}\n.card {background: var(--panel);padding: 2.5rem;border-radius: 20px;box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.2);border: 1px solid var(--border)}\n.plans-stack {display: flex;flex-direction: column;gap: 2rem}\n.plan-card {background: var(--panel);padding: 2.5rem;border-radius: 20px;box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.2);border: 1px solid var(--border);display: grid;grid-template-columns: 1fr 2fr 1fr;gap: 2rem;align-items: center}\n@media (max-width: 768px) {\n  .plan-card {grid-template-columns: 1fr;gap: 1.5rem}\n}\n.plan-card.featured {border-color: var(--accent);background: linear-gradient(135deg, var(--panel), #112a4d)}\n.price {font-size: 1.8rem;font-weight: bold;color: var(--accent)}\n.annual {font-size: 0.85rem;color: var(--muted);margin-top: 0.25rem}\nul {list-style: none}\nul li {margin-bottom: 0.5rem;color: var(--muted);position: relative;padding-left: 1.2rem}\nul li::before {content: \"—\";position: absolute;left: 0;color: var(--accent)}\n.faq-group {margin-bottom: 3rem}\n.faq-item {background: var(--panel);padding: 2rem;border-radius: 16px;margin-bottom: 1rem;border: 1px solid var(--border)}\nfooter {text-align: center;color: var(--muted);padding: 4rem 0 2rem;border-top: 1px solid var(--border)}\n</style><main>\n  <header>\n    <div class=\"hero-left\">\n      <h1>技术边境</h1>\n      <p class=\"hero-desc\">网络连接与跨域传输解决方案</p>\n      <nav class=\"nav-tags\">\n        <a href=\"#about\">关于系统</a>\n        <a href=\"#features\">核心机制</a>\n        <a href=\"#plans\">服务套餐</a>\n        <a href=\"#faq\">常见问题</a>\n      </nav>\n    </div>\n    <div class=\"hero-right\">\n      <p>在复杂的网络环境中，稳定与速度是唯一的度量标准。</p>\n      <p>技术边境重构底层传输协议，剥离冗余开销，为您提供清爽、直接、可靠的数据通路。</p>\n      <p>极简架构。即刻连通。</p>\n    </div>\n  </header>\n\n  <section id=\"about\">\n    <h2>关于系统</h2>\n    <div class=\"card\">\n      <p>技术边境专注于打破物理网络带来的延迟与阻隔。我们不堆砌营销辞藻，只用扎实的专线节点与智能路由策略，确保每一次数据交互都精准高效。无论您身处何地，都能获得如本地般的顺畅体验。</p>\n    </div>\n  </section>\n\n  <section id=\"features\">\n    <h2>核心机制</h2>\n    <div class=\"features-grid\">\n      <div class=\"card\">\n        <h3>智能分流</h3>\n        <p>自动识别本地与跨域请求，按需分配最优链路，减少不必要的跃点损耗。</p>\n      </div>\n      <div class=\"card\">\n        <h3>专线节点</h3>\n        <p>精选高质量骨干网直连通道，避开拥堵公开路由，保障高峰期平稳运行。</p>\n      </div>\n      <div class=\"card\">\n        <h3>全端适配</h3>\n        <p>支持主流操作系统与多设备同时在线，配置简便，即连即用。</p>\n      </div>\n    </div>\n  </section>\n\n  <section id=\"plans\">\n    <h2>服务套餐</h2>\n    <div class=\"plans-stack\">\n      <div class=\"card plan-card\">\n        <div>\n          <h3>基础版</h3>\n          <div class=\"price\">¥15/月</div>\n          <div class=\"annual\">按年付仅需 ¥150/年</div>\n        </div>\n        <div>\n          <ul>\n            <li>每月 100GB 极速流量</li>\n            <li>支持 3 台设备同时在线</li>\n            <li>解锁基础流媒体</li>\n            <li>普通线路节点池</li>\n          </ul>\n        </div>\n        <div>\n          <a href=\"#\">选择基础版 →</a>\n        </div>\n      </div>\n\n      <div class=\"card plan-card featured\">\n        <div>\n          <h3>旗舰版</h3>\n          <div class=\"price\">¥35/月</div>\n          <div class=\"annual\">按年付仅需 ¥350/年</div>\n        </div>\n        <div>\n          <ul>\n            <li>每月 300GB 极速流量</li>\n            <li>支持 5 台设备同时在线</li>\n            <li>全节点原生流媒体解锁</li>\n            <li>IPLC 专线游戏加速优化</li>\n            <li>7x24 优先工单支持</li>\n          </ul>\n        </div>\n        <div>\n          <a href=\"#\">选择旗舰版 →</a>\n        </div>\n      </div>\n\n      <div class=\"card plan-card\">\n        <div>\n          <h3>团队版</h3>\n          <div class=\"price\">¥85/月</div>\n          <div class=\"annual\">按年付仅需 ¥850/年</div>\n        </div>\n        <div>\n          <ul>\n            <li>每月 1000GB 极速流量</li>\n            <li>支持 20 台设备同时在线</li>\n            <li>VIP 专属高带宽节点</li>\n            <li>支持企业定制路由</li>\n            <li>专属客户经理服务</li>\n          </ul>\n        </div>\n        <div>\n          <a href=\"#\">选择团队版 →</a>\n        </div>\n      </div>\n    </div>\n  </section>\n\n  <section id=\"faq\">\n    <h2>常见问题</h2>\n    \n    <div class=\"faq-group\">\n      <h3>账户与接入</h3>\n      <div class=\"faq-item\">\n        <h3>如何开始使用技术边境？</h3>\n        <p>注册账户并选择适合的套餐后，您将获得专属的订阅链接，导入至对应客户端即可完成配置。</p>\n      </div>\n      <div class=\"faq-item\">\n        <h3>支持哪些客户端设备？</h3>\n        <p>我们全面兼容主流系统平台，涵盖桌面端与移动端常见应用软件。</p>\n      </div>\n    </div>\n\n    <div class=\"faq-group\">\n      <h3>流量与技术</h3>\n      <div class=\"faq-item\">\n        <h3>流量是如何计算的？</h3>\n        <p>流量计算包含上传与下载双向数据总和。当月未使用完的流量不累计至次月。</p>\n      </div>\n      <div class=\"faq-item\">\n        <h3>节点遇到波动怎么办？</h3>\n        <p>系统内置自动健康检查机制。若单节点异常，客户端会自动切换至备用可用节点。</p>\n      </div>\n    </div>\n  </section>\n\n  <footer>\n    <p>© 技术边境. 保留所有权利。</p>\n  </footer>\n</main>",
+          "hash": "746c44fa59265925c4be5677601cf890384504aa51e7503cda5e2845d304825a",
+          "seo": {
+            "title": "技术边境 - 网络连接与跨域传输解决方案",
+            "keywords": "技术边境, 跨域传输, 网络连接, 专线加速, 数据同步",
+            "description": "技术边境提供高效可靠的网络连接与跨域传输方案。精简架构，稳定运行，助力团队与个人打破物理壁垒。"
+          },
+          "provider": "grok",
+          "model": "gemini-3.7-flash",
+          "design": {
+            "no": "2222",
+            "hero": "7 窄栏居左配大面积留白",
+            "palette": "3 深海蓝配琥珀",
+            "nav": "3 首屏内嵌锚点标签",
+            "card": "3 大圆角软阴影",
+            "plans_view": "3 阶梯式递进排列",
+            "faq_view": "3 按主题分组",
+            "tone": "3 简洁利落的短句",
+            "order": "首屏优先，其余区块由 AI 根据已选构图和信息关系安排"
+          }
+        }
+      }
+    }
+  ],
+  "domain": {
+    "apex": "kecawnb.cn",
+    "host": "p-ddb4c4a559.kecawnb.cn",
+    "kind": "subdomain",
+    "candidate_roots_ref": "subdomain_roots:91e741dce7c147d9ce91af6f84daa678dae755807d903b04925261e0a3a8d804",
+    "prefix_mode": "auto"
+  },
+  "friendlinks": [],
+  "file_hashes": {
+    "index.html": "5d749b81a65f1d741805e1534fb9ee12d270fdf6d19a2b094f3217519277458c",
+    "sitemap.xml": "c783c8a6b2ff0e4b0144f45844a8e790c280fefd996867df0f2807ef0b2d3bb1",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "0f54ceb79cb20e603e3446a4da963db7d559364ce7de84e818e57568144437a8",
+    "robots.txt": "cfbc7aace13850cc831aa2acff7f9eaf4be5464a53242c1251c51858279859bd",
+    "ba32918e1da5192d8bac71f4c06013d7.txt": "3911dc8e4df425409833567e017ff5725acaa4e3d59f622fd38275d7aee2c5e2"
+  },
+  "revision": "ed5dc50805d24422d69b5062a7a93ff344f7bcd75395fdc337de58fb8cb3df22"
+}
